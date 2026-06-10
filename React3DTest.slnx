@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="React3DTest.vcxproj" />
+  <Project Path="React3DTest.vcxproj" Id="5b5eba00-f080-442a-bd82-6b09ae9f1116" />
 </Solution>
